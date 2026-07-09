@@ -1,0 +1,13 @@
+{
+  "name": "payment-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm ci --prefix server && npm ci --prefix client && npm run build --prefix server && npm run build --prefix client",
+    "start": "node server/dist/index.js",
+    "test": "npm test --prefix server"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
